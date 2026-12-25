@@ -1,0 +1,21 @@
+# Vivado-generated output
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+*.dcp
+*.rpx
+*.wdf
+*.sdb
+*.backup.*
+
+# Tool and OS files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
